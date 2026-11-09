@@ -73,11 +73,12 @@ Feedback, issues, bug reports and contributions are welcome.
 
 #TODO License
 
-> [!important] AI usage disclosure
-> > - No agentic AI was used.
-> > - AI was used very sparingly for code, and only to help solve specific problems.
-> > - AI was sometimes used for troubleshooting and research.
-> > - Some AI was used in the past for documentation, but it was completely edited or removed.
+> [!important] 
+> **AI usage disclosure**
+> - No agentic AI was used.
+> - AI was used very sparingly for code, and only to help solve specific problems.
+> - AI was sometimes used for troubleshooting and research.
+> - Some AI was used in the past for documentation, but it was completely edited or removed.
 
 ---
 Documentation inspiration:
