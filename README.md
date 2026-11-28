@@ -9,18 +9,18 @@ It aims to provide:
 + Good user experience and fast compilation.
 + A compiler and language that is easy to customize and extend.
 
-Take a look at the [homepage](Homepage.md) for a map of the documentation or read the [vision document](Vision.md) for a better look at what Crow is trying to do.
+Take a look at the [homepage](docs/Homepage.md) for a map of the documentation or read the [vision document](./docs/Vision.md) for a better look at what Crow is trying to do.
 # Getting started
 <!-- 
 Getting started: install + example (hello world or other simple program) + tooling + create project. Don't go into details, just an overview easy to follow. [Getting started -WIP-](Getting%20started%20-WIP-.md) for a better guide?
 -->
 The compiler cannot be used standalone yet.
 3 options are available:
-1. Run the compiler directly using `npm run main -- ${crow file}`
+1. Run the compiler directly using `npm run main -- ${crow file}`. It compiles then run the code. The folder `/test/sample/phase 3` contains valid programs you can try. Try it with `npm run main -- "./test/samples/phase 3/phase3typeDef.lang"`
 2. Run the tests using `npm run test`
-3. Use it as a library in another node project. (add the dependency in `package.json` using `"crow-compiler": "file:../crow-compiler"`  or some other path)
+3. Use it as a library in another node project. Add the dependency using `npm install git+https://github.com/Darvass69/crow-compiler#latest-stable`
 
-You can use [obsidian](https://obsidian.md/) to view the documentation. Open the folder as a vault and make sure to enable community plugins and CSS snippets.
+You can use [obsidian](https://obsidian.md/) to view the documentation. Open the folder as a vault and enable community plugins and CSS snippets.
 
 # Current status
 <!-- 
@@ -28,18 +28,22 @@ Talk about what is and isn't done, what is stable, what is WIP, what is producti
 -->
 
 > [!warning]
-> The whole compiler is currently being re-written to be easier to develop and integrate into a language server. It might not currently be in a working state.
+> The whole compiler is going to be completely re-written. It has a lot of issues and its just not nice to use.
+> The new version will be made to be easier to develop and integrate into a language server.
 
 This project is very early in its development. Syntax and features will change quite quickly, and the compiler API is unstable. It currently only compiles to WASM, but other targets are planned.
 
-Only the most basic features work: 
+Only the most basic features work:
 + control flow (if, else if, else, while)
 + variables
 + functions (no forward declaration, and no recursion)
 + basic arithmetic, comparison and logical operators
 + int32 and bool types
-# Known issues
 
+# Known issues
++ Lexer prints tokens to the console
++ Parser throws at the first error encountered
++ Identifiers and scopes are fairly brittle
 
 # Roadmap
 Incomplete list of features and tasks. The order roughly reflect their priority and their dependencies. Not all features are fully designed yet.
@@ -51,7 +55,7 @@ Incomplete list of features and tasks. The order roughly reflect their priority 
 - [ ] Unit and fuzz testing
 - [ ] Add debugging symbols, source mapping and full introspection into the compiler.
 - [ ] Compiler as a library (with stable API and a build system/build library)
-- [ ] LSP/CLI tool
+- [~] (started) LSP/CLI tool
 
 - [ ] Implement the core of the type system (refinements/typestate).
 - [ ] Generate TS types from exports + typescript integration

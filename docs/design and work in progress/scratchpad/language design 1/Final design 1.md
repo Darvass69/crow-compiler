@@ -5,11 +5,8 @@
 
 // Statements
 
-
-
 // Block expressions
 
-// if, 2 variants. `if ... then ... else ...` is equivalent to the ternary operator.
 var y = if (cond1) {
 	result if (cond2) {
 		result res1;
@@ -17,23 +14,10 @@ var y = if (cond1) {
 } else if (cond3) {
 	result res2;
 } else {
-	reslt res3;
+	result res3;
 }
 
-
-
 // Expressions
-
-// ternary if
-var x = if cond1
-	then if cond2
-		then res1
-		else _
-	else if cond3
-		then res2
-	else res3
-
-
 
 // primitive literals
 // number

@@ -1,3 +1,5 @@
+# Crow Vision
+
 Crow is an application programming language designed to combine the flexibility and development experience of high-level dynamic languages with the safety, control, and performance of low-level statically typed languages.
 
 Using Crow feels like using a dynamic language, but everything is statically typed. That way, you don't have to choose between flexibility and control. We use contracts to define guarantees and requirements and bidirectional typing allows to infer most contracts and manually specify the rest. That way, you can gradually introduce specificity exactly when you need it.

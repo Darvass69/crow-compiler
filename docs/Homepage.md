@@ -1,11 +1,11 @@
 # Important pages
-[README](README.md)
-[Vision](Vision.md): The vision and philosophy of Crow.
-[Getting started -WIP-](Getting%20started%20-WIP-.md): To start using Crow and make your first program.
-[Language reference -WIP-](Language%20reference%20-WIP-.md): Reference for the language.
++ [README](../README.md)
++ [Vision](Vision.md): The vision and philosophy of Crow.
++ [Getting started -WIP-](user%20guide/Getting%20started%20-WIP-.md): To start using Crow and make your first program.
++ [Language reference -WIP-](user%20guide/Language%20reference%20-WIP-.md): Reference for the language.
 
-[Architecture design 1](Architecture%20design%201.md) A very messy document that contains the most recent architecture design for the compiler.
-[Language syntax 1](Language%20syntax%201.md) A very messy document that contains the most recent design for the language. Reading it is not recommended.
++ [Architecture design 1](design%20and%20work%20in%20progress/scratchpad/Architecture%20design%201.md) A very messy document that contains the most recent architecture design for the compiler.
++ [Language syntax 1](design%20and%20work%20in%20progress/scratchpad/language%20design%201/Language%20syntax%201.md) A very messy document that contains the most recent design for the language. Reading it is not recommended.
 
 # Documentation map
 1. architecture and maintenance

@@ -1,6 +1,6 @@
 // equivalent to floor(sqrt(n))
 
-var n: bool = 27;
+var n: int32 = 27;
 var _guess = 0;
 var result: int32;
 
