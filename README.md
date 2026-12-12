@@ -10,17 +10,28 @@ It aims to provide:
 + A compiler and language that is easy to customize and extend.
 
 Take a look at the [homepage](docs/Homepage.md) for a map of the documentation or read the [vision document](./docs/Vision.md) for a better look at what Crow is trying to do.
+
+You can use [obsidian](https://obsidian.md/) to view the documentation. Open the folder as a vault and enable community plugins and CSS snippets.
+
 # Getting started
 <!-- 
 Getting started: install + example (hello world or other simple program) + tooling + create project. Don't go into details, just an overview easy to follow. [Getting started -WIP-](Getting%20started%20-WIP-.md) for a better guide?
 -->
+Install [node](https://nodejs.org/en/download), then run `npm install`.
+
 The compiler cannot be used standalone yet.
 3 options are available:
-1. Run the compiler directly using `npm run main -- ${crow file}`. It compiles then run the code. The folder `/test/sample/phase 3` contains valid programs you can try. Try it with `npm run main -- "./test/samples/phase 3/phase3typeDef.lang"`
+1. Run the compiler directly.
 2. Run the tests using `npm run test`
 3. Use it as a library in another node project. Add the dependency using `npm install git+https://github.com/Darvass69/crow-compiler#latest-stable`
 
-You can use [obsidian](https://obsidian.md/) to view the documentation. Open the folder as a vault and enable community plugins and CSS snippets.
+## Running the compiler
++ Use `npm run main -- ${crow file}` to compile and run a Crow file.
++ The folder `/test/sample/phase 3` contains valid programs you can try. Try it with `npm run main -- "./test/samples/phase 3/example.lang"`
+
+We generate compilation artifacts in `/out`. To view `/out/mir.dot`, use the `tintinweb.graphviz-interactive-preview` vs code extension or any other Graphviz viewer.
+
+![dot](./img/mir-dot-example.svg)
 
 # Current status
 <!-- 
@@ -36,7 +47,7 @@ This project is very early in its development. Syntax and features will change q
 Only the most basic features work:
 + control flow (if, else if, else, while)
 + variables
-+ functions (no forward declaration, and no recursion)
++ functions (no forward declaration, no recursion. You can only return at the end of the function)
 + basic arithmetic, comparison and logical operators
 + int32 and bool types
 

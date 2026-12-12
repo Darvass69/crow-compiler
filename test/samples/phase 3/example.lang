@@ -1,0 +1,24 @@
+var n = 9;
+
+// equivalent to floor(sqrt(n))
+function sqrt(n: int32): int32 {
+  var guess = 0;
+  var result: int32 = 0;
+  if (n == 0) {
+    result = 0;
+  } else if (n < 0) {
+    result = 0-1;
+  } else {
+    while ((guess + 1) * (guess + 1) <= n) {
+			guess = guess + 1;
+		}
+		result = guess;
+  }
+  return result;
+}
+
+print sqrt(n);
+print sqrt(25);
+print sqrt(19);
+print sqrt(100);
+print sqrt(101);
