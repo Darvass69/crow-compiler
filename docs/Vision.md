@@ -46,7 +46,7 @@ Crow fixes that problem by allowing different parts of the program to have diffe
 	+ tagged union/algebraic data types
 	+ refinement types
 	+ bidirectional typing
-	+ flow-aware bounds checking/typestate
+	+ typestate/flow-aware type bounds checking (keep track of lower and higher type bounds line by line)
 	+ contracts define requirements and guarantees.
 	+ borrow checking
 + Tooling
